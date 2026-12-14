@@ -1,0 +1,11 @@
+{
+  "name": "tk-circuit-breaker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Circuit breaker plugin for OpenCode (V1 hooks) — PDP/PII and loop/runaway protection.",
+  "scripts": {
+    "sim": "node sim/run-sim.mjs",
+    "replay": "node sim/production-replay.mjs"
+  }
+}

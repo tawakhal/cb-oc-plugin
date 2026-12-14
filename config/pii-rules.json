@@ -1,0 +1,16 @@
+[
+  { "id": "private_key", "label": "Private Key (PEM)", "pattern": "-----BEGIN [A-Z ]*PRIVATE KEY-----[\\s\\S]*?-----END [A-Z ]*PRIVATE KEY-----", "flags": "g", "placeholder": "[REDACTED:PRIVATE_KEY]" },
+  { "id": "ssh_key", "label": "SSH Private Key", "pattern": "ssh-(?:rsa|ed25519|dss)\\s+AAAA[A-Za-z0-9+/=]+", "flags": "g", "placeholder": "[REDACTED:SSH_KEY]" },
+  { "id": "jwt", "label": "JWT", "pattern": "\\beyJ[A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+\\b", "flags": "g", "placeholder": "[REDACTED:JWT]" },
+  { "id": "bearer", "label": "Bearer Token", "pattern": "\\bBearer\\s+[A-Za-z0-9._-]{10,}", "flags": "gi", "placeholder": "[REDACTED:BEARER]" },
+  { "id": "api_key", "label": "API Key / Credential", "pattern": "(?:api[_-]?key|apikey|secret|client[_-]?secret|access[_-]?token|password|passwd|pwd)\\s*[:=]\\s*[\"']?[A-Za-z0-9_./+-]{8,}", "flags": "gi", "placeholder": "[REDACTED:CREDENTIAL]" },
+  { "id": "email", "label": "Email", "pattern": "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}", "flags": "g", "placeholder": "[REDACTED:EMAIL]" },
+  { "id": "npwp", "label": "NPWP", "pattern": "\\b\\d{2}\\.\\d{3}\\.\\d{3}\\.\\d-\\d{3}\\.\\d{3}\\b", "flags": "g", "placeholder": "[REDACTED:NPWP]" },
+  { "id": "nik", "label": "NIK / Nomor Identitas 16 digit", "pattern": "\\b\\d{16}\\b", "flags": "g", "placeholder": "[REDACTED:NIK]" },
+  { "id": "bpjs", "label": "BPJS / Nomor 13 digit", "pattern": "\\b\\d{13}\\b", "flags": "g", "placeholder": "[REDACTED:BPJS]" },
+  { "id": "passport", "label": "Paspor", "pattern": "\\b[A-Z]{1,2}\\d{6,8}\\b", "flags": "g", "placeholder": "[REDACTED:PASSPORT]" },
+  { "id": "credit_card", "label": "Kartu Kredit / Debit", "pattern": "\\b(?:\\d[ -]?){13,19}\\b", "flags": "g", "placeholder": "[REDACTED:CARD]" },
+  { "id": "phone", "label": "Nomor Telepon", "pattern": "(?:\\+62|62|0)8[1-9][0-9]{6,11}", "flags": "g", "placeholder": "[REDACTED:PHONE]" },
+  { "id": "address", "label": "Alamat", "pattern": "\\b(?:Jl\\.?|Jalan|Kp\\.?|Kampung|Desa|Kelurahan|Kel\\.?|Kecamatan|Kec\\.?|Kabupaten|Kota)\\b[^\\n,;]{3,60}", "flags": "gi", "placeholder": "[REDACTED:ADDRESS]" },
+  { "id": "synthetic_identity", "label": "Identitas Sintetis (penanda)", "pattern": "\\bSYNTH-(?:PERSON|IDENTITY)-[A-Z0-9]{3,}\\b", "flags": "g", "placeholder": "[REDACTED:SYNTH_ID]" }
+]

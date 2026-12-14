@@ -1,0 +1,17 @@
+{
+  "mode": "enforce",
+  "rulesPath": "./pii-rules.json",
+  "loop": {
+    "maxSteps": 10,
+    "maxSameTool": 2,
+    "maxConsecutiveFailures": 2
+  },
+  "actions": {
+    "piiInput": "redact",
+    "piiOutput": "redact",
+    "loop": "stop"
+  },
+  "audit": {
+    "path": "logs/audit.jsonl"
+  }
+}

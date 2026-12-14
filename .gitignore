@@ -1,0 +1,12 @@
+# Local/internal material — not published to this repo
+/docs/
+/README.md
+
+# Runtime audit logs: keep the folder (.gitkeep) but never commit log contents
+/logs/*.jsonl
+
+# Editor/OS & internal
+.opencode/
+node_modules/
+.DS_Store
+sim/fixtures/
