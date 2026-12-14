@@ -1,6 +1,6 @@
 # Local/internal material — not published to this repo
 /docs/
-/README.md
+/README-DOCS.md
 
 # Runtime audit logs: keep the folder (.gitkeep) but never commit log contents
 /logs/*.jsonl
